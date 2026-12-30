@@ -2,22 +2,23 @@
 
 @theme {
   --font-display: "Montserrat", ui-sans-serif, system-ui, sans-serif;
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 
   --color-vermilion: #E05A2B;
   --color-vermilion-dark: #C44A20;
-  --color-obsidian: #111318;
-  --color-obsidian-soft: #1B1E26;
+  --color-obsidian: #0B0D12;
+  --color-obsidian-soft: #141821;
   --color-offwhite: #F7F5F0;
   --color-offwhite-deep: #EFECE4;
   --color-slate-brand: #4A4E5A;
-  --color-hairline: #E2DFD7;
+  --color-hairline: #E5E2DA;
 }
 
 @layer base {
   html {
     font-family: var(--font-sans);
-    background-color: var(--color-offwhite);
+    background-color: #FFFFFF;
     color: var(--color-obsidian);
     scroll-behavior: smooth;
   }
@@ -29,6 +30,7 @@
   h5,
   h6 {
     font-family: var(--font-display);
+    text-wrap: balance;
   }
 
   :focus-visible {
@@ -41,33 +43,269 @@
   font-family: var(--font-display);
 }
 
+.font-mono-tech {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
 .tabular-nums {
   font-variant-numeric: tabular-nums;
 }
 
-.bg-architectural-grid {
+/* Precision B2B Architectural Grid Overlays */
+.bg-grid-dark {
   background-image:
-    linear-gradient(to right, rgba(17, 19, 24, 0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(17, 19, 24, 0.045) 1px, transparent 1px);
-  background-size: 40px 40px;
+    linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 56px 56px;
 }
 
-.bg-architectural-grid-dark {
+.bg-grid-light {
   background-image:
-    linear-gradient(to right, rgba(247, 245, 240, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(247, 245, 240, 0.05) 1px, transparent 1px);
-  background-size: 40px 40px;
+    linear-gradient(to right, rgba(11, 13, 18, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(11, 13, 18, 0.04) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+.mask-radial-fade {
+  mask-image: radial-gradient(ellipse 80% 72% at 50% 35%, #000 35%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 80% 72% at 50% 35%, #000 35%, transparent 100%);
+}
+
+/* Cursor-Reactive Hero Obsidian Stage */
+.bg-hero-obsidian {
+  background-color: #0B0D12;
+  background-image:
+    radial-gradient(620px circle at var(--mx, 72%) var(--my, 28%), rgba(224, 90, 43, 0.19), transparent 58%),
+    radial-gradient(760px circle at 15% 85%, rgba(224, 90, 43, 0.08), transparent 62%),
+    radial-gradient(640px circle at 88% 82%, rgba(247, 245, 240, 0.045), transparent 65%),
+    linear-gradient(180deg, #0B0D12 0%, #0F121A 65%, #0B0D12 100%);
+}
+
+/* Modern Seamless Light & Dark Section Transitions */
+.bg-white-gallery {
+  background: linear-gradient(180deg, #FFFFFF 0%, #FCFBF8 100%);
+}
+
+.bg-showcase-atmosphere {
+  background: linear-gradient(
+    180deg,
+    #FCFBF8 0%,
+    #F7F5F0 24%,
+    #FFFFFF 56%,
+    #F7F5F0 86%,
+    #F4F1E9 100%
+  );
+}
+
+.bg-obsidian-atmosphere {
+  background:
+    radial-gradient(58% 48% at 14% 12%, rgba(224, 90, 43, 0.18) 0%, rgba(224, 90, 43, 0) 66%),
+    radial-gradient(45% 42% at 88% 82%, rgba(247, 245, 240, 0.05) 0%, rgba(247, 245, 240, 0) 70%),
+    linear-gradient(180deg, #0B0D12 0%, #131722 52%, #0B0D12 100%);
+}
+
+.bg-obsidian-conversion {
+  background:
+    radial-gradient(60% 70% at 82% 20%, rgba(224, 90, 43, 0.24) 0%, rgba(224, 90, 43, 0) 65%),
+    radial-gradient(45% 60% at 12% 90%, rgba(247, 245, 240, 0.05) 0%, rgba(247, 245, 240, 0) 70%),
+    linear-gradient(180deg, #0B0D12 0%, #151924 55%, #0B0D12 100%);
+}
+
+.bg-white-to-sand {
+  background: linear-gradient(180deg, #FFFFFF 0%, #FAF8F4 42%, #F4F1E9 100%);
+}
+
+.bg-sand-to-white {
+  background: linear-gradient(180deg, #F4F1E9 0%, #FAF8F4 52%, #FFFFFF 100%);
+}
+
+.bg-showcase-stage-dark-glow {
+  background:
+    radial-gradient(62% 58% at 18% 12%, rgba(224, 90, 43, 0.2) 0%, rgba(224, 90, 43, 0) 65%),
+    radial-gradient(48% 55% at 88% 88%, rgba(247, 245, 240, 0.05) 0%, rgba(247, 245, 240, 0) 70%);
+}
+
+.bg-showcase-stage-light-glow {
+  background:
+    radial-gradient(58% 54% at 84% 12%, rgba(224, 90, 43, 0.09) 0%, rgba(224, 90, 43, 0) 65%),
+    radial-gradient(50% 48% at 12% 92%, rgba(242, 239, 231, 0.85) 0%, rgba(242, 239, 231, 0) 70%);
+}
+
+/* Kinetic Motion Keyframes (GPU Compositor Only) */
+@keyframes marqueeScroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 34s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@keyframes beamFlow {
+  0% {
+    stroke-dashoffset: 180;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-beam {
+  stroke-dasharray: 28 152;
+  animation: beamFlow 3.2s linear infinite;
+}
+
+.animate-beam-slow {
+  stroke-dasharray: 24 156;
+  animation: beamFlow 4.4s linear infinite;
+}
+
+@keyframes showcasePanelEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.992);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.showcase-panel-enter {
+  animation: showcasePanelEnter 380ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-hero-in {
+  animation: heroFadeUp 650ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-hero-delay-1 {
+  animation: heroFadeUp 650ms cubic-bezier(0.16, 1, 0.3, 1) 90ms both;
+}
+
+.animate-hero-delay-2 {
+  animation: heroFadeUp 650ms cubic-bezier(0.16, 1, 0.3, 1) 180ms both;
+}
+
+/* Tactile Bento & Card Elevation */
+.bento-card {
+  transition:
+    transform 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 200ms ease,
+    box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.bento-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(11, 13, 18, 0.22);
+  box-shadow: 0 22px 44px -26px rgba(11, 13, 18, 0.18);
+}
+
+.card-elevated {
+  box-shadow:
+    0 1px 2px rgba(11, 13, 18, 0.04),
+    0 12px 28px -18px rgba(11, 13, 18, 0.1);
+  transition:
+    transform 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 200ms ease;
+}
+
+.card-elevated:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 2px 6px rgba(11, 13, 18, 0.05),
+    0 22px 42px -22px rgba(11, 13, 18, 0.16);
+}
+
+.card-dark-glass {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  transition:
+    transform 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 200ms ease,
+    background-color 200ms ease;
+}
+
+.card-dark-glass:hover {
+  border-color: rgba(224, 90, 43, 0.5);
+  background: rgba(255, 255, 255, 0.055);
+}
+
+/* Custom Modern Range Slider */
+input[type="range"].anvid-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: rgba(255, 255, 255, 0.14);
+  height: 6px;
+  border-radius: 999px;
+}
+
+input[type="range"].anvid-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  background: #E05A2B;
+  border: 2px solid #FFFFFF;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(224, 90, 43, 0.5);
+  transition: transform 150ms ease;
+}
+
+input[type="range"].anvid-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+}
+
+input[type="range"].anvid-slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  background: #E05A2B;
+  border: 2px solid #FFFFFF;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(224, 90, 43, 0.5);
 }
 
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
+  .animate-marquee,
+  .animate-beam,
+  .animate-beam-slow,
+  .animate-hero-in,
+  .animate-hero-delay-1,
+  .animate-hero-delay-2,
+  .showcase-panel-enter {
+    animation: none !important;
+  }
   *,
   *::before,
   *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
 }

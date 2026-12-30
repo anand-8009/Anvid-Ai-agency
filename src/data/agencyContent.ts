@@ -7,46 +7,11 @@ export interface NavItem {
 }
 
 export const NAV_ITEMS: NavItem[] = [
-  { label: 'Home', href: '#home' },
   { label: 'Services', href: '#services' },
-  { label: 'Calculator', href: '#calculator' },
-  { label: 'Engagements', href: '#engagements' },
-  { label: 'Solutions', href: '#solutions' },
-  { label: 'About Us', href: '#about' },
-  { label: 'Contact', href: '#contact' },
-];
-
-export interface QuickGoal {
-  label: string;
-  serviceValue: string;
-  goalSummary: string;
-}
-
-export const HERO_QUICK_GOALS: QuickGoal[] = [
-  {
-    label: 'Respond to leads in minutes, not days',
-    serviceValue: 'AI Agents & Automation',
-    goalSummary:
-      'We want to capture, qualify, and route inbound leads automatically so our sales team follows up immediately.',
-  },
-  {
-    label: 'Eliminate repetitive manual team work',
-    serviceValue: 'Intelligent Workflows & Integrations',
-    goalSummary:
-      'We want to connect our disconnected tools and automate repetitive operational workflows across teams.',
-  },
-  {
-    label: 'Turn our website into a lead engine',
-    serviceValue: 'Website & Web Application Development',
-    goalSummary:
-      'We want to redesign or build a fast, high-trust website or web application that converts qualified visitors.',
-  },
-  {
-    label: 'Build a custom AI tool for our workflow',
-    serviceValue: 'Custom AI Solutions',
-    goalSummary:
-      'We want a bespoke AI application or internal tool engineered specifically around our business processes.',
-  },
+  { label: 'Showcase', href: '#showcase' },
+  { label: 'Impact', href: '#impact' },
+  { label: 'Process', href: '#how-we-work' },
+  { label: 'About', href: '#about' },
 ];
 
 export interface TrustPillar {
@@ -56,751 +21,295 @@ export interface TrustPillar {
 
 export const TRUST_PILLARS: TrustPillar[] = [
   {
-    title: 'IITian & NITian Founded',
-    detail: 'Led by engineers trained at India’s premier technical institutions.',
+    title: 'IIT & NIT Founded',
+    detail: 'Built by engineers from India’s top technical institutes.',
   },
   {
-    title: 'Outcome Before Tooling',
-    detail: 'We start with what needs to change in your business—not AI buzzwords.',
+    title: 'All-in-One Digital Team',
+    detail: 'Websites, apps, AI, social media, and automation under one roof.',
   },
   {
-    title: 'Human + AI Execution',
-    detail: 'Domain judgment and guardrails paired with reliable automation.',
+    title: 'Made for Real Growth',
+    detail: 'Focused on getting you more leads, better trust, and saved hours.',
   },
   {
-    title: 'Built Around Your Stack',
-    detail: 'Engineered for your exact workflows, tools, and commercial realities.',
-  },
-  {
-    title: 'Global Delivery',
-    detail: 'Partnering with companies across India, the US, the UK, and worldwide.',
+    title: 'India & Global Clients',
+    detail: 'Working smoothly with businesses in India, the US, UK, and worldwide.',
   },
 ];
 
 export type ServiceId =
-  | 'ai-agents'
-  | 'intelligent-workflows'
-  | 'web-development'
-  | 'digital-marketing'
-  | 'custom-ai';
+  | 'website-development'
+  | 'app-development'
+  | 'ai-integration'
+  | 'social-media-marketing'
+  | 'business-automation';
 
 export interface ServiceItem {
   id: ServiceId;
   number: string;
   title: string;
-  transformationHeadline: string;
-  beforeReality: string;
-  afterReality: string;
+  shortBenefit: string;
+  whatYouGet: string;
   formValue: string;
-  summary: string;
-  capabilities: string[];
-  businessBenefit: string;
+  deliverables: string[];
   ctaLabel: string;
 }
 
 export const SERVICES: ServiceItem[] = [
   {
-    id: 'ai-agents',
+    id: 'website-development',
     number: '01',
-    title: 'AI Agents & Automation',
-    transformationHeadline:
-      'Reclaim your team’s day from repetitive inquiries and manual triage.',
-    beforeReality:
-      'Skilled people buried in routine tickets, slow lead follow-ups, and copy-paste work.',
-    afterReality:
-      'Purpose-built agents resolve routine work around the clock and escalate high-value cases cleanly.',
-    formValue: 'AI Agents & Automation',
-    summary:
-      'Intelligent AI agents engineered with clear business rules and human escalation paths—so speed never compromises accuracy.',
-    capabilities: [
-      'Intelligent AI agents',
-      'Customer support automation',
-      'Lead generation automation',
-      'Business process automation',
+    title: 'Website Development',
+    shortBenefit: 'A modern website that builds instant trust and brings inquiries.',
+    whatYouGet:
+      'A fast, mobile-ready business website or online store that clearly explains what you do and makes it effortless for visitors to contact or buy from you.',
+    formValue: 'Website Development',
+    deliverables: [
+      'Business & company websites',
+      'High-converting landing pages',
+      'E-commerce & online stores',
+      'SEO-ready, mobile-first design',
     ],
-    businessBenefit:
-      'Faster response times, consistent execution, and freed capacity for strategic client work.',
-    ctaLabel: 'Automate Routine Work',
+    ctaLabel: 'Build My Website',
   },
   {
-    id: 'intelligent-workflows',
+    id: 'app-development',
     number: '02',
-    title: 'Intelligent Workflows & Integrations',
-    transformationHeadline:
-      'Replace disconnected spreadsheets with one synchronized operating system.',
-    beforeReality:
-      'CRM, billing, email, and project tools out of sync—forcing manual reconciliation every week.',
-    afterReality:
-      'Reliable API pipelines move verified data automatically between every system you run.',
-    formValue: 'Intelligent Workflows & Integrations',
-    summary:
-      'System-to-system workflow architecture that removes friction between sales, delivery, and finance without ripping out tools you already rely on.',
-    capabilities: [
-      'Workflow automation',
-      'API integrations',
-      'CRM automation',
-      'Cross-platform business systems',
+    title: 'App Development',
+    shortBenefit: 'Custom mobile and web apps built around your users.',
+    whatYouGet:
+      'A clean, reliable mobile app (iOS & Android) or web application that gives your customers a smooth experience or simplifies how your team works every day.',
+    formValue: 'App Development',
+    deliverables: [
+      'iOS & Android mobile apps',
+      'Custom web apps & SaaS products',
+      'Customer portals & booking apps',
+      'Clean UI built to scale smoothly',
     ],
-    businessBenefit:
-      'Eliminate manual re-entry errors and give leadership one clear operational picture.',
-    ctaLabel: 'Unify Your Systems',
+    ctaLabel: 'Discuss My App',
   },
   {
-    id: 'web-development',
+    id: 'ai-integration',
     number: '03',
-    title: 'Website & Web Application Development',
-    transformationHeadline:
-      'Turn passive website traffic into qualified, high-trust business conversations.',
-    beforeReality:
-      'Outdated, generic pages that fail to communicate credibility to serious domestic or global buyers.',
-    afterReality:
-      'Fast, conversion-engineered websites and SaaS applications wired directly into your sales pipeline.',
-    formValue: 'Website & Web Application Development',
-    summary:
-      'Modern digital infrastructure engineered for positioning clarity, mobile speed, technical SEO, and effortless lead capture.',
-    capabilities: [
-      'Business websites',
-      'SaaS applications',
-      'Custom web applications',
-      'Conversion-focused landing pages',
+    title: 'AI Integration',
+    shortBenefit: 'Add practical AI features directly into your website, app, or tools.',
+    whatYouGet:
+      'Smart AI chatbots, customer assistants, and intelligent tools trained on your business info—answering questions accurately and helping your team move faster.',
+    formValue: 'AI Integration',
+    deliverables: [
+      '24/7 website & WhatsApp AI assistants',
+      'AI features inside your app or SaaS',
+      'Smart search over company documents',
+      'Safe human handoff for complex cases',
     ],
-    businessBenefit:
-      'Earn instant commercial authority and turn first impressions into booked consultations.',
-    ctaLabel: 'Upgrade Your Digital Presence',
+    ctaLabel: 'Add AI to My Business',
   },
   {
-    id: 'digital-marketing',
+    id: 'social-media-marketing',
     number: '04',
-    title: 'Digital Marketing & Growth Systems',
-    transformationHeadline:
-      'Shift from sporadic campaign bursts to a repeatable acquisition machine.',
-    beforeReality:
-      'Inconsistent outreach, manual content bottlenecks, and zero visibility into what drives inquiries.',
-    afterReality:
-      'Structured lead-nurture workflows, brand-aligned content pipelines, and disciplined attribution.',
-    formValue: 'Digital Marketing & Growth Systems',
-    summary:
-      'Growth infrastructure that pairs automated distribution and CRM tracking with human editorial control.',
-    capabilities: [
-      'Marketing automation',
-      'Lead generation systems',
-      'Content workflows',
-      'Digital growth infrastructure',
+    title: 'Social Media Marketing',
+    shortBenefit: 'Turn consistent content and ads into real business leads.',
+    whatYouGet:
+      'A clear content plan, eye-catching posts and reels, and targeted ad campaigns that keep your brand visible and bring qualified customers to your inbox.',
+    formValue: 'Social Media Marketing',
+    deliverables: [
+      'Instagram, LinkedIn & social management',
+      'Content calendars, creatives & reels',
+      'Paid lead-generation ad campaigns',
+      'Clear monthly growth & lead tracking',
     ],
-    businessBenefit:
-      'Build predictable pipeline momentum that compounds month after month.',
-    ctaLabel: 'Build a Growth System',
+    ctaLabel: 'Grow My Social Media',
   },
   {
-    id: 'custom-ai',
+    id: 'business-automation',
     number: '05',
-    title: 'Custom AI Solutions',
-    transformationHeadline:
-      'Stop bending your business around rigid off-the-shelf software.',
-    beforeReality:
-      'Clumsy workarounds and generic tools that do not fit your proprietary data or industry rules.',
-    afterReality:
-      'Bespoke internal AI tools and data-driven software built around your exact competitive edge.',
-    formValue: 'Custom AI Solutions',
-    summary:
-      'Custom-engineered applications tailored to specialized bottlenecks where generic SaaS tools fall short.',
-    capabilities: [
-      'Business-specific AI applications',
-      'AI-powered internal tools',
-      'Data-driven systems',
-      'Customized technology solutions',
+    title: 'Business Automation',
+    shortBenefit: 'Stop wasting hours on repetitive manual follow-ups and admin.',
+    whatYouGet:
+      'Connected tools that automatically capture leads, send instant replies, update your CRM or spreadsheets, and handle routine daily tasks without manual effort.',
+    formValue: 'Business Automation',
+    deliverables: [
+      'Instant lead capture & follow-up flows',
+      'CRM, WhatsApp & email integrations',
+      'Automated invoicing & weekly reports',
+      'Custom workflow & API connections',
     ],
-    businessBenefit:
-      'Own reliable, maintainable technology aligned directly with how your business creates value.',
-    ctaLabel: 'Scope a Custom Solution',
+    ctaLabel: 'Automate My Workflow',
   },
 ];
 
-export type ProblemGroup = 'all' | 'revenue' | 'operations';
-
-export interface ProblemSolutionItem {
+export interface TransformationRow {
   id: string;
-  group: Exclude<ProblemGroup, 'all'>;
-  category: string;
-  problem: string;
-  operationalCost: string;
-  anvidSolution: string;
-  transformationShift: string;
+  area: string;
+  before: string;
+  after: string;
+  howWeHelp: string;
 }
 
-export const PROBLEMS_WE_SOLVE: ProblemSolutionItem[] = [
+export const KEY_TRANSFORMATIONS: TransformationRow[] = [
   {
-    id: 'repetitive-tasks',
-    group: 'operations',
-    category: 'Operations',
-    problem: 'Too much time spent on repetitive tasks',
-    operationalCost:
-      'Skilled staff lose hours every week copying updates, formatting reports, and triaging routine requests.',
-    anvidSolution:
-      'Automated execution pipelines and task-specific AI agents with human review for edge cases.',
-    transformationShift:
-      'Your team stops acting like manual middleware and focuses on high-judgment work.',
+    id: 'digital-first-impression',
+    area: 'Website & App',
+    before: 'An outdated website—or no app—making your business look smaller than it is.',
+    after: 'A fast, modern website or app that wins buyer trust within seconds.',
+    howWeHelp: 'Website Development & App Development',
   },
   {
-    id: 'manual-leads',
-    group: 'revenue',
-    category: 'Sales Pipeline',
-    problem: 'Manual lead management',
-    operationalCost:
-      'Serious prospects wait in crowded inboxes while slow follow-up quietly hands deals to faster competitors.',
-    anvidSolution:
-      'Automated lead capture, qualification scoring, enrichment, and instant CRM routing.',
-    transformationShift:
-      'Every qualified inquiry receives immediate structure, context, and assigned ownership.',
+    id: 'consistent-leads',
+    area: 'Visibility & Leads',
+    before: 'Posting randomly on social media and hoping referrals bring enough work.',
+    after: 'Consistent brand content and targeted campaigns bringing steady inquiries.',
+    howWeHelp: 'Social Media Marketing',
   },
   {
-    id: 'inefficient-ops',
-    group: 'operations',
-    category: 'Workflows',
-    problem: 'Inefficient business operations',
-    operationalCost:
-      'Approvals, handoffs, and internal updates rely on scattered chat messages and founder intervention.',
-    anvidSolution:
-      'Rule-driven workflow orchestration with automated triggers, checklists, and clear ownership.',
-    transformationShift:
-      'Predictable internal execution that runs smoothly without constant micromanagement.',
+    id: 'fast-response',
+    area: 'Speed & Support',
+    before: 'Leads wait hours for replies while your team repeats the same answers daily.',
+    after: 'AI assistants reply immediately and route ready buyers straight to you.',
+    howWeHelp: 'AI Integration & Business Automation',
   },
   {
-    id: 'high-overhead',
-    group: 'operations',
-    category: 'Unit Economics',
-    problem: 'High operational overhead',
-    operationalCost:
-      'Every new client or order forces linear increases in manual coordination and administrative cost.',
-    anvidSolution:
-      'Intelligent automation layers that absorb high-volume routine processing before human escalation.',
-    transformationShift:
-      'Expand client delivery capacity while keeping operating overhead disciplined.',
-  },
-  {
-    id: 'digital-presence',
-    group: 'revenue',
-    category: 'Conversion & Trust',
-    problem: 'Poor digital presence',
-    operationalCost:
-      'Unclear messaging and slow websites make capable businesses look smaller and less trustworthy than they are.',
-    anvidSolution:
-      'Conversion-engineered websites and landing pages built around clear positioning and buyer outcomes.',
-    transformationShift:
-      'A digital storefront that earns international trust and drives qualified inbound leads.',
-  },
-  {
-    id: 'disconnected-systems',
-    group: 'operations',
-    category: 'Infrastructure',
-    problem: 'Disconnected software systems',
-    operationalCost:
-      'CRM, invoicing, support desks, and spreadsheets tell different stories, slowing critical decisions.',
-    anvidSolution:
-      'Custom API integrations uniting business applications around one reliable data flow.',
-    transformationShift:
-      'Real-time alignment across sales, operations, and leadership from one source of truth.',
-  },
-  {
-    id: 'scaling-processes',
-    group: 'revenue',
-    category: 'Scale Readiness',
-    problem: 'Difficulty scaling business processes',
-    operationalCost:
-      'Workflows that worked at an early stage break down when expanding across new regions or higher volume.',
-    anvidSolution:
-      'Modular software architecture and documented AI systems built for reliability under load.',
-    transformationShift:
-      'Repeatable operating infrastructure ready for Indian, US, UK, and global growth.',
-  },
-];
-
-export interface WorkflowNode {
-  stage: string;
-  label: string;
-  detail: string;
-  accent?: boolean;
-}
-
-export interface SolutionUseCase {
-  id: string;
-  index: string;
-  title: string;
-  audience: string;
-  beforeShift: string;
-  afterShift: string;
-  summary: string;
-  explanation: string;
-  serviceId: ServiceId;
-  nodes: WorkflowNode[];
-  deliverables: string[];
-}
-
-export const SOLUTIONS_USE_CASES: SolutionUseCase[] = [
-  {
-    id: 'lead-qualification',
-    index: '01',
-    title: 'Automated Lead Generation & Qualification',
-    audience: 'B2B Services · SaaS · Marketing Agencies',
-    beforeShift: 'Unstructured inquiries sitting unread in shared inboxes.',
-    afterShift: 'Pre-qualified prospects routed into your CRM with full discovery briefs.',
-    summary:
-      'Capture inbound inquiries across web forms and channels, qualify intent automatically, and route high-priority prospects directly into your sales calendar.',
-    explanation:
-      'Instead of manually sorting every inquiry, a structured qualification workflow validates company details, categorizes budget and scope, summarizes requirements, and notifies the right account owner inside your CRM.',
-    serviceId: 'ai-agents',
-    nodes: [
-      {
-        stage: 'Input',
-        label: 'Multi-Channel Inquiry',
-        detail: 'Website forms, email, and landing pages',
-      },
-      {
-        stage: 'Intelligence',
-        label: 'AI Qualification Agent',
-        detail: 'Extracts scope, urgency, and fit criteria',
-        accent: true,
-      },
-      {
-        stage: 'Integration',
-        label: 'CRM & Calendar Sync',
-        detail: 'Creates enriched deal record and routes owner',
-      },
-      {
-        stage: 'Outcome',
-        label: 'Prepared Sales Call',
-        detail: 'Team enters discovery with full context',
-      },
-    ],
-    deliverables: [
-      'Structured lead intake & qualification logic',
-      'Automated CRM enrichment & tagging',
-      'Instant tailored acknowledgment workflows',
-    ],
-  },
-  {
-    id: 'customer-support',
-    index: '02',
-    title: 'AI-Powered Customer Support',
-    audience: 'E-Commerce · SaaS · Educational Institutions',
-    beforeShift: 'Support queues clogged with the same routine questions every day.',
-    afterShift: 'Policy-grounded instant answers with seamless human escalation.',
-    summary:
-      'Resolve repetitive Tier-1 questions accurately from verified company documentation while escalating complex or sensitive issues to human specialists.',
-    explanation:
-      'Support agents stay grounded in your approved policies, order systems, and knowledge bases. When a ticket requires human judgment, the system hands off a structured summary so customers never repeat themselves.',
-    serviceId: 'ai-agents',
-    nodes: [
-      {
-        stage: 'Input',
-        label: 'Customer Ticket / Chat',
-        detail: 'Order status, billing, or onboarding query',
-      },
-      {
-        stage: 'Intelligence',
-        label: 'Grounded Support Agent',
-        detail: 'Checks approved docs and live system APIs',
-        accent: true,
-      },
-      {
-        stage: 'Routing',
-        label: 'Confidence & Policy Gate',
-        detail: 'Resolves routine cases or escalates edge cases',
-      },
-      {
-        stage: 'Outcome',
-        label: 'Fast Resolution + Handoff',
-        detail: 'Human specialists focus on complex cases',
-      },
-    ],
-    deliverables: [
-      'Knowledge-base retrieval & policy guardrails',
-      'Helpdesk & ticketing API integration',
-      'Structured human-escalation summaries',
-    ],
-  },
-  {
-    id: 'business-reporting',
-    index: '03',
-    title: 'Automated Business Reporting',
-    audience: 'Founders · SME Leadership · Operations Teams',
-    beforeShift: 'Hours spent every Friday stitching CSV exports into slides.',
-    afterShift: 'Clean, scheduled leadership briefs generated automatically from live systems.',
-    summary:
-      'Consolidate operational metrics from finance, CRM, project tools, and marketing platforms into clear scheduled leadership briefs.',
-    explanation:
-      'Automated connectors extract verified records on a defined schedule, check for anomalies, and deliver readable executive summaries to decision-makers without manual spreadsheet work.',
-    serviceId: 'intelligent-workflows',
-    nodes: [
-      {
-        stage: 'Sources',
-        label: 'Operational Systems',
-        detail: 'CRM, invoicing, support, and analytics APIs',
-      },
-      {
-        stage: 'Pipeline',
-        label: 'Automated Aggregation',
-        detail: 'Standardizes records and validates consistency',
-      },
-      {
-        stage: 'Intelligence',
-        label: 'Anomaly & Trend Brief',
-        detail: 'Highlights variances and operational priorities',
-        accent: true,
-      },
-      {
-        stage: 'Outcome',
-        label: 'Scheduled Executive Digest',
-        detail: 'Delivered weekly or daily to leadership',
-      },
-    ],
-    deliverables: [
-      'Cross-platform API connectors & data hygiene',
-      'Automated weekly/monthly reporting pipelines',
-      'Clear internal dashboard or digest delivery',
-    ],
-  },
-  {
-    id: 'sales-workflows',
-    index: '04',
-    title: 'Intelligent Sales Workflows',
-    audience: 'Startups · Consultancies · B2B Teams',
-    beforeShift: 'Account leads bogged down in CRM hygiene and slow proposal drafting.',
-    afterShift: 'Clean pipelines, fast structured proposals, and disciplined follow-ups.',
-    summary:
-      'Streamline call preparation, proposal drafting, CRM hygiene, and post-call follow-ups so account teams spend more time closing business.',
-    explanation:
-      'Connect meeting notes, CRM stages, and document templates into a coordinated sales workflow that drafts structured follow-ups and keeps pipeline stages accurate under human approval.',
-    serviceId: 'intelligent-workflows',
-    nodes: [
-      {
-        stage: 'Trigger',
-        label: 'Discovery Call Completed',
-        detail: 'Call notes and client requirements logged',
-      },
-      {
-        stage: 'Intelligence',
-        label: 'Proposal & Brief Assistant',
-        detail: 'Maps scope against approved service templates',
-        accent: true,
-      },
-      {
-        stage: 'Approval',
-        label: 'Human Review Gate',
-        detail: 'Account lead verifies pricing and commitments',
-      },
-      {
-        stage: 'Outcome',
-        label: 'CRM Update & Follow-Up',
-        detail: 'Clean pipeline records and timely next steps',
-      },
-    ],
-    deliverables: [
-      'CRM workflow & pipeline stage automation',
-      'Structured proposal & brief generation workflows',
-      'Automated follow-up reminders & task creation',
-    ],
-  },
-  {
-    id: 'marketing-systems',
-    index: '05',
-    title: 'AI-Powered Marketing Systems',
-    audience: 'Marketing Agencies · D2C Brands · Growth Teams',
-    beforeShift: 'Inconsistent publishing schedules and manual campaign tracking.',
-    afterShift: 'Repeatable content operations and segmented nurture systems.',
-    summary:
-      'Build repeatable content operations, campaign tracking, and lead-nurture infrastructure guided by your brand voice and editorial standards.',
-    explanation:
-      'Structure how research, content repurposing, multi-channel publishing, and lead attribution run across your marketing stack—always keeping brand review firmly in human hands.',
-    serviceId: 'digital-marketing',
-    nodes: [
-      {
-        stage: 'Strategy',
-        label: 'Brand & Audience Brief',
-        detail: 'Approved messaging guidelines and campaign goals',
-      },
-      {
-        stage: 'Workflow',
-        label: 'Content & Asset Pipeline',
-        detail: 'Structured drafting and multi-format adaptation',
-        accent: true,
-      },
-      {
-        stage: 'Distribution',
-        label: 'Nurture & Channel Sync',
-        detail: 'Email sequences, CRM segments, and scheduling',
-      },
-      {
-        stage: 'Feedback',
-        label: 'Attribution & Iteration',
-        detail: 'Clear visibility into inquiries by channel',
-      },
-    ],
-    deliverables: [
-      'Brand-aligned content & editorial automation',
-      'Segmented email & lead-nurture sequences',
-      'Unified campaign tracking & analytics setup',
-    ],
-  },
-  {
-    id: 'digital-infrastructure',
-    index: '06',
-    title: 'Business Website & Digital Infrastructure',
-    audience: 'SMEs · Startups · Global Service Providers',
-    beforeShift: 'Static websites disconnected from lead qualification and operations.',
-    afterShift: 'Conversion-focused web platforms connected directly to your workflows.',
-    summary:
-      'Engineer conversion-focused websites, client portals, and custom web applications designed to connect cleanly with your backend workflows.',
-    explanation:
-      'Your website should operate as an active business system, not a static brochure. We design responsive interfaces backed by clean code, SEO architecture, and direct integration into your lead and operations tools.',
-    serviceId: 'web-development',
-    nodes: [
-      {
-        stage: 'Architecture',
-        label: 'UX & Conversion Design',
-        detail: 'Clear positioning, speed, and accessibility',
-      },
-      {
-        stage: 'Engineering',
-        label: 'Custom Web Application',
-        detail: 'Modern TypeScript frontend and clean API layer',
-        accent: true,
-      },
-      {
-        stage: 'Integration',
-        label: 'Connected Business Stack',
-        detail: 'Hooks into CRM, analytics, and automation',
-      },
-      {
-        stage: 'Outcome',
-        label: 'Scalable Digital Presence',
-        detail: 'Built to earn international client confidence',
-      },
-    ],
-    deliverables: [
-      'Custom responsive website or SaaS web app',
-      'Technical SEO & performance foundations',
-      'Backend-ready lead capture & portal integrations',
-    ],
-  },
-];
-
-export interface WhyAnvidPillar {
-  number: string;
-  title: string;
-  description: string;
-}
-
-export const WHY_CHOOSE_ANVID: WhyAnvidPillar[] = [
-  {
-    number: '01',
-    title: 'IITian & NITian-Led Expertise',
-    description:
-      'Our engineering foundation combines rigorous computer science training from IITs and NITs with practical software delivery discipline.',
-  },
-  {
-    number: '02',
-    title: 'Human-Centric AI Implementation',
-    description:
-      'We design systems where artificial intelligence handles speed and scale while qualified humans remain in control of critical decisions.',
-  },
-  {
-    number: '03',
-    title: 'Customized, Never One-Size-Fits-All',
-    description:
-      'Every architecture is scoped around your specific processes, tools, and compliance needs—not forced into rigid pre-built templates.',
-  },
-  {
-    number: '04',
-    title: 'Transformation-First Thinking',
-    description:
-      'We measure every technical decision against what visibly improves in your daily operations, not how trendy the tooling sounds.',
-  },
-  {
-    number: '05',
-    title: 'Scalable, Maintainable Technology',
-    description:
-      'Clean codebases, documented workflows, and modular integrations ensure your systems remain reliable as your organization grows.',
-  },
-  {
-    number: '06',
-    title: 'Transparent Collaboration',
-    description:
-      'Clear project scoping, realistic timelines, honest technical trade-offs, and regular milestone visibility across time zones.',
+    id: 'one-partner',
+    area: 'Simplicity',
+    before: 'Wasting time managing separate agencies for website, marketing, and tech.',
+    after: 'One reliable IIT & NIT-led team connecting your site, app, marketing, and automation.',
+    howWeHelp: 'All Services Under One Roof',
   },
 ];
 
 export interface ProcessStep {
   step: string;
   title: string;
-  summary: string;
-  clientShift: string;
-  details: string[];
+  description: string;
 }
 
-export const HOW_WE_WORK_STEPS: ProcessStep[] = [
+export const SIMPLE_PROCESS: ProcessStep[] = [
   {
     step: '01',
-    title: 'Discover',
-    summary: 'Pinpoint the exact operational bottlenecks costing you time or revenue.',
-    clientShift: 'You gain a clear map of where automation pays off first.',
-    details: [
-      'Audit existing workflows, software stack, and friction points',
-      'Define concrete business outcomes and guardrails',
-      'Prioritize highest-leverage operational changes',
-    ],
+    title: 'Free Discovery Call',
+    description:
+      'Tell us what you need—a website, app, AI feature, marketing, or automation. No technical jargon.',
   },
   {
     step: '02',
-    title: 'Strategize',
-    summary: 'Architect the right system before a single line of production code is written.',
-    clientShift: 'You approve a transparent blueprint, timeline, and scope.',
-    details: [
-      'Select the right mix of AI agents, APIs, and custom software',
-      'Establish human-in-the-loop checkpoints and data hygiene',
-      'Align on milestones and integration architecture',
-    ],
+    title: 'Clear Plan & Private Quote',
+    description:
+      'We share a simple roadmap, timeline, and custom quote tailored to your exact business goals.',
   },
   {
     step: '03',
-    title: 'Build',
-    summary: 'Engineer, connect, and test the complete system against real scenarios.',
-    clientShift: 'Your team sees working software integrated into daily tools.',
-    details: [
-      'Develop custom web applications, agents, and pipelines',
-      'Connect cleanly with your CRM, email, and internal databases',
-      'Validate edge cases with real operating workflows',
-    ],
+    title: 'Build & Review',
+    description:
+      'Our team designs, develops, and connects everything with regular updates so you see progress clearly.',
   },
   {
     step: '04',
-    title: 'Optimize',
-    summary: 'Roll out smoothly, refine edge cases, and equip your team to scale.',
-    clientShift: 'The new workflow becomes your reliable everyday standard.',
-    details: [
-      'Monitor operational reliability and output accuracy post-launch',
-      'Deliver clear documentation and team onboarding',
-      'Expand workflows as your business volume grows',
-    ],
+    title: 'Launch & Support',
+    description:
+      'We launch smoothly, train your team, and stay available to help you grow and optimize.',
   },
 ];
 
-export interface DemoProject {
+export interface EngagementOption {
   id: string;
-  classification: string;
-  title: string;
-  sector: string;
-  transformationFocus: string;
-  overview: string;
-  businessProblem: string;
-  solutionImplemented: string;
-  technologies: string[];
-  resultsStatus: string;
+  name: string;
+  bestFor: string;
+  examples: string;
+  featured?: boolean;
+  ctaLabel: string;
+  serviceValue: string;
 }
 
-export const DEMO_PROJECTS: DemoProject[] = [
+export const ENGAGEMENT_OPTIONS: EngagementOption[] = [
   {
-    id: 'demo-lead-engine',
-    classification: 'Demonstration Concept',
-    title: 'Automated B2B Lead Qualification & CRM Routing Engine',
-    sector: 'B2B Services & SaaS Operations',
-    transformationFocus: 'From slow manual inbox triage → To structured instant routing',
-    overview:
-      'Reference implementation demonstrating how multi-channel inquiries can be captured, structured, qualified, and routed to sales representatives without manual triage.',
-    businessProblem:
-      'Growing service companies frequently receive unstructured inquiries across website forms and email, causing delayed responses and inconsistent CRM tracking.',
-    solutionImplemented:
-      'Built an intake pipeline with schema-validated capture, automated intent and scope categorization, CRM deal creation, and instant internal brief summaries for account leads.',
-    technologies: ['TypeScript', 'REST / Webhook APIs', 'AI Classification Agent', 'CRM Automation'],
-    resultsStatus:
-      'Demonstration blueprint. Verified production metrics will be published here as client deployments are completed and approved for disclosure.',
+    id: 'single-service',
+    name: 'Single Project',
+    bestFor: 'Businesses starting with one clear goal',
+    examples:
+      'A new business website, a mobile/web app, an AI chatbot, or one key workflow automation.',
+    ctaLabel: 'Start One Project',
+    serviceValue: 'Website Development',
   },
   {
-    id: 'demo-support-triage',
-    classification: 'Demonstration Concept',
-    title: 'Knowledge-Grounded Customer Support & Escalation Assistant',
-    sector: 'E-Commerce & Educational Platforms',
-    transformationFocus: 'From repetitive ticket queues → To grounded Tier-1 resolution',
-    overview:
-      'Reference architecture illustrating policy-compliant support automation that answers repetitive customer queries while handing complex cases cleanly to human agents.',
-    businessProblem:
-      'Support teams spend a large share of daily capacity answering recurring status, policy, and onboarding questions, creating queues for high-priority requests.',
-    solutionImplemented:
-      'Engineered a document-grounded retrieval workflow paired with strict confidence thresholds, helpdesk ticket synchronization, and structured handoff briefs for human specialists.',
-    technologies: ['React', 'Retrieval Pipeline', 'Helpdesk API Integration', 'Human Escalation Gate'],
-    resultsStatus:
-      'Demonstration blueprint. Verified response-time and resolution outcomes will replace this slot once client case studies are published.',
+    id: 'complete-upgrade',
+    name: 'Full Digital Growth Setup',
+    bestFor: 'Businesses upgrading multiple areas together',
+    examples:
+      'Website or app + AI integration + automated lead follow-ups + social media launch.',
+    featured: true,
+    ctaLabel: 'Plan a Full Upgrade',
+    serviceValue: 'Multiple Services (Full Growth Package)',
   },
   {
-    id: 'demo-executive-reporting',
-    classification: 'Demonstration Concept',
-    title: 'Cross-Platform Operations Hub & Automated Reporting System',
-    sector: 'SME Leadership & Marketing Agencies',
-    transformationFocus: 'From weekly spreadsheet stitching → To live operational clarity',
-    overview:
-      'Reference web application and workflow pipeline designed to unify disconnected sales, project delivery, and billing data into reliable executive reporting.',
-    businessProblem:
-      'Leadership teams relying on separate tools for CRM, task management, and invoicing face hours of manual reconciliation each week and delayed operational visibility.',
-    solutionImplemented:
-      'Designed scheduled API synchronization jobs, structured validation checks, and a clean web reporting interface delivering concise weekly operational briefs.',
-    technologies: ['React + TypeScript', 'Node.js / Express', 'Scheduled API Sync', 'Automated Briefs'],
-    resultsStatus:
-      'Demonstration blueprint. Actual client impact figures will be added only from audited, client-approved deployments.',
+    id: 'monthly-partner',
+    name: 'Monthly Marketing & Tech Partner',
+    bestFor: 'Ongoing social media growth and automation support',
+    examples:
+      'Monthly social media content, ad campaigns, website updates, and continuous automation.',
+    ctaLabel: 'Explore Monthly Support',
+    serviceValue: 'Social Media Marketing',
   },
 ];
 
-export interface TestimonialSlot {
+export interface SimpleFaqItem {
   id: string;
-  engagementTrack: string;
-  targetProfile: string;
-  placeholderNote: string;
+  question: string;
+  answer: string;
 }
 
-export const TESTIMONIAL_SLOTS: TestimonialSlot[] = [
+export const SIMPLE_FAQS: SimpleFaqItem[] = [
   {
-    id: 'slot-automation',
-    engagementTrack: 'AI Agents & Workflow Automation',
-    targetProfile: 'Verified Client Review · Pending Publication',
-    placeholderNote:
-      'Reserved for verified feedback from an operations or automation engagement. Anvid AI Agency does not publish fabricated names, ratings, or quotes.',
+    id: 'one-service',
+    question: 'Can I hire Anvid for just one service—like only a website or only social media?',
+    answer:
+      'Yes. Many clients start with just a website, an app, or social media marketing, and add AI integration or automation later once they see results.',
   },
   {
-    id: 'slot-web-saas',
-    engagementTrack: 'Web Application & Digital Infrastructure',
-    targetProfile: 'Verified Client Review · Pending Publication',
-    placeholderNote:
-      'Reserved for verified feedback from a custom website or web application client once delivered and approved for public attribution.',
+    id: 'pricing',
+    question: 'How does pricing work?',
+    answer:
+      'Every project is quoted privately after a free discovery call based on what you actually need. That way you never pay for bloated packages or unnecessary features.',
   },
   {
-    id: 'slot-custom-ai',
-    engagementTrack: 'Custom AI & Growth Systems',
-    targetProfile: 'Verified Client Review · Pending Publication',
-    placeholderNote:
-      'Reserved for verified feedback from an Indian or international client partnership following production rollout.',
+    id: 'timeline',
+    question: 'How long does it take to launch a website, app, or automation?',
+    answer:
+      'Business websites and focused automations typically launch within 2 to 4 weeks. Custom mobile/web apps and larger multi-service setups follow clear weekly milestones.',
+  },
+  {
+    id: 'existing-site',
+    question: 'Can you add AI or automation to our existing website and tools?',
+    answer:
+      'Yes. You do not need to rebuild everything from scratch. We integrate AI assistants, WhatsApp/email automation, and CRM workflows right into the tools you already use.',
+  },
+  {
+    id: 'location',
+    question: 'Do you work with businesses outside India?',
+    answer:
+      'Yes. Our IIT & NIT-founded team works with businesses across India as well as clients in the US, UK, and international markets with clear remote communication.',
   },
 ];
 
 export const SERVICE_OPTIONS: string[] = [
-  'AI Agents & Automation',
-  'Intelligent Workflows & Integrations',
-  'Website & Web Application Development',
-  'Digital Marketing & Growth Systems',
-  'Custom AI Solutions',
-  'Multiple Services / Technical Consultation',
+  'Website Development',
+  'App Development',
+  'AI Integration',
+  'Social Media Marketing',
+  'Business Automation',
+  'Multiple Services (Full Growth Package)',
 ];
 
 export const BUDGET_OPTIONS: string[] = [
-  'Under $2,500 (or ₹2L)',
-  '$2,500 – $7,500 (or ₹2L – ₹6L)',
-  '$7,500 – $15,000 (or ₹6L – ₹12L)',
-  '$15,000 – $35,000 (or ₹12L – ₹30L)',
-  '$35,000+ (Enterprise / Custom Program)',
-  'To Be Determined After Discovery',
+  'Under $2,000 (or ₹1.5L)',
+  '$2,000 – $5,000 (or ₹1.5L – ₹4L)',
+  '$5,000 – $15,000 (or ₹4L – ₹12L)',
+  '$15,000+ (Custom / Enterprise)',
+  'Not Sure Yet — Let’s Discuss',
 ];
 
 export const COMMUNICATION_METHODS: string[] = [
-  'Email',
+  'WhatsApp / Phone Call',
   'Video Call (Google Meet / Zoom)',
-  'Phone / WhatsApp',
-  'Slack / Microsoft Teams',
+  'Email',
 ];

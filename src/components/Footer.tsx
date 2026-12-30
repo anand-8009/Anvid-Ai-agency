@@ -18,7 +18,8 @@ export function Footer({ onSelectService }: FooterProps) {
 
   return (
     <>
-      <footer className="border-t border-[#262A34] bg-[#111318] text-[#F7F5F0]">
+      <div className="bg-[#EAE5DC] px-2 pt-2 sm:px-4 lg:px-6">
+        <footer className="bg-obsidian-atmosphere mx-auto max-w-[1440px] rounded-t-[2rem] text-[#F7F5F0] sm:rounded-t-[2.75rem]">
         <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-12">
             {/* Brand Column with Official Framed Logo */}
@@ -47,9 +48,9 @@ export function Footer({ onSelectService }: FooterProps) {
 
               <p className="mt-5 max-w-sm text-sm leading-relaxed text-[#A6AAB6]">
                 Human Intelligence. Artificial Intelligence. Real Business
-                Growth. An IITian and NITian-founded technology consultancy
-                engineering practical AI automation, workflows, and custom web
-                applications.
+                Growth. An IIT &amp; NIT-founded agency building websites, apps,
+                AI integrations, social media marketing, and business
+                automation.
               </p>
 
               <div className="mt-6 flex flex-wrap items-center gap-3 text-xs text-[#C6C9D2]">
@@ -62,10 +63,10 @@ export function Footer({ onSelectService }: FooterProps) {
                 </a>
                 <a
                   href="#contact"
-                  aria-label="X social profile placeholder"
+                  aria-label="Instagram and social profile placeholder"
                   className="rounded-md border border-[#2B303B] px-3 py-1.5 font-medium transition-colors duration-150 hover:border-[#E05A2B] hover:text-[#FFFFFF]"
                 >
-                  X / Social (Placeholder)
+                  Instagram / X (Placeholder)
                 </a>
               </div>
             </div>
@@ -96,6 +97,14 @@ export function Footer({ onSelectService }: FooterProps) {
                 Navigation
               </h3>
               <ul className="mt-4 space-y-2.5">
+                <li>
+                  <a
+                    href="#home"
+                    className="text-sm text-[#C6C9D2] transition-colors duration-150 hover:text-[#FFFFFF]"
+                  >
+                    Home
+                  </a>
+                </li>
                 {NAV_ITEMS.map((item) => (
                   <li key={item.href}>
                     <a
@@ -108,26 +117,10 @@ export function Footer({ onSelectService }: FooterProps) {
                 ))}
                 <li>
                   <a
-                    href="#leadership"
+                    href="#contact"
                     className="text-sm text-[#C6C9D2] transition-colors duration-150 hover:text-[#FFFFFF]"
                   >
-                    Founding Leadership
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="#faq"
-                    className="text-sm text-[#C6C9D2] transition-colors duration-150 hover:text-[#FFFFFF]"
-                  >
-                    Buyer FAQ
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="#portfolio"
-                    className="text-sm text-[#C6C9D2] transition-colors duration-150 hover:text-[#FFFFFF]"
-                  >
-                    Project Showcase
+                    Free Consultation
                   </a>
                 </li>
               </ul>
@@ -199,7 +192,8 @@ export function Footer({ onSelectService }: FooterProps) {
             </div>
           </div>
         </div>
-      </footer>
+        </footer>
+      </div>
 
       {/* Accessible Legal Documentation Modal */}
       {legalModal && (

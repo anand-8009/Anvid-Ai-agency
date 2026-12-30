@@ -1,15 +1,12 @@
 import { useCallback, useState } from 'react';
 import { ConversionAndInquiry } from './components/ConversionAndInquiry';
-import { EngagementModelsSection } from './components/EngagementModelsSection';
 import { Footer } from './components/Footer';
 import { Hero } from './components/Hero';
 import { LeadershipAndFaqSection } from './components/LeadershipAndFaqSection';
 import { Navbar } from './components/Navbar';
-import { PortfolioAndTestimonials } from './components/PortfolioAndTestimonials';
 import { ProblemsSection } from './components/ProblemsSection';
 import { ServicesSection } from './components/ServicesSection';
-import { SolutionsSection } from './components/SolutionsSection';
-import { TransformationCalculator } from './components/TransformationCalculator';
+import { VisualShowcaseSection } from './components/VisualShowcaseSection';
 import { WhyAndProcessSection } from './components/WhyAndProcessSection';
 import { SERVICE_OPTIONS } from './data/agencyContent';
 
@@ -26,7 +23,7 @@ export default function App() {
     }
   }, []);
 
-  const handleSelectTransformation = useCallback(
+  const handleSelectService = useCallback(
     (serviceFormValue: string, goalSummary?: string) => {
       setSelectedService(serviceFormValue);
       if (goalSummary) {
@@ -38,7 +35,7 @@ export default function App() {
   );
 
   return (
-    <div className="min-h-screen bg-[#F7F5F0] text-[#111318]">
+    <div className="min-h-screen bg-[#FFFFFF] text-[#0B0D12]">
       <a
         href="#main-content"
         className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:rounded-md focus:bg-[#111318] focus:px-4 focus:py-2 focus:text-xs focus:font-semibold focus:text-[#FFFFFF]"
@@ -51,26 +48,16 @@ export default function App() {
       <main id="main-content">
         <Hero
           onBookConsultation={scrollToInquiryForm}
-          onSelectGoal={handleSelectTransformation}
+          onSelectService={handleSelectService}
         />
 
-        <ServicesSection onSelectService={handleSelectTransformation} />
+        <ServicesSection onSelectService={handleSelectService} />
+
+        <VisualShowcaseSection onSelectService={handleSelectService} />
 
         <ProblemsSection onStartConsultation={scrollToInquiryForm} />
 
-        <TransformationCalculator
-          onApplyEstimate={handleSelectTransformation}
-        />
-
-        <EngagementModelsSection
-          onSelectEngagement={handleSelectTransformation}
-        />
-
-        <SolutionsSection onSelectService={handleSelectTransformation} />
-
-        <WhyAndProcessSection />
-
-        <PortfolioAndTestimonials onStartProject={scrollToInquiryForm} />
+        <WhyAndProcessSection onSelectEngagement={handleSelectService} />
 
         <LeadershipAndFaqSection onAskQuestion={scrollToInquiryForm} />
 
@@ -80,7 +67,7 @@ export default function App() {
         />
       </main>
 
-      <Footer onSelectService={handleSelectTransformation} />
+      <Footer onSelectService={handleSelectService} />
     </div>
   );
 }

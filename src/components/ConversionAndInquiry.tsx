@@ -14,6 +14,7 @@ import {
   COMMUNICATION_METHODS,
   SERVICE_OPTIONS,
 } from '../data/agencyContent';
+import { BRAND_VISUALS } from '../data/brandVisuals';
 import {
   submitProjectInquiry,
   validateProjectInquiry,
@@ -138,50 +139,64 @@ export function ConversionAndInquiry({
 
   return (
     <section id="contact" aria-labelledby="conversion-heading">
-      {/* Section K: Final Conversion Banner */}
-      <div className="bg-architectural-grid-dark relative border-t border-[#262A34] bg-[#111318] py-20 text-[#F7F5F0]">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
-            <div className="lg:col-span-8">
-              <div className="mb-4 flex items-center gap-2.5">
-                <svg
-                  width="16"
-                  height="16"
-                  viewBox="0 0 24 24"
-                  aria-hidden="true"
-                  className="shrink-0"
+      {/* Section K: Sculpted Atmospheric Final Conversion Banner */}
+      <div className="bg-gradient-to-b from-[#F4F1E9] via-[#F5F2EB] to-[#F7F5F0] px-2 pt-4 sm:px-4 lg:px-6">
+        <div className="bg-obsidian-conversion relative mx-auto max-w-[1440px] overflow-hidden rounded-[2rem] py-20 text-[#F7F5F0] shadow-[0_32px_70px_-30px_rgba(17,19,24,0.55)] sm:rounded-[2.75rem]">
+          {/* Subtle Architectural Backdrop Blend */}
+          <img
+            src={BRAND_VISUALS.heroArchitecture.src}
+            alt=""
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 h-full w-full object-cover object-right opacity-[0.14] mix-blend-luminosity"
+          />
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#111318] via-[#111318]/90 to-[#111318]/65"
+          />
+
+          <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
+              <div className="lg:col-span-8">
+                <div className="mb-4 flex items-center gap-2.5">
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    className="shrink-0"
+                  >
+                    <path d="M12 2L2 22H8.5L12 14.5Z" fill="#E05A2B" />
+                    <path d="M12 2L22 22H15.5L12 14.5Z" fill="#F7F5F0" />
+                  </svg>
+                  <span className="font-display text-xs font-bold tracking-[0.14em] text-[#E05A2B] uppercase">
+                    Ready for What Changes Next?
+                  </span>
+                </div>
+
+                <h2
+                  id="conversion-heading"
+                  className="font-display text-3xl font-extrabold tracking-tight text-[#FFFFFF] sm:text-4xl lg:text-[2.65rem] lg:leading-[1.1]"
                 >
-                  <path d="M12 2L2 22H8.5L12 14.5Z" fill="#E05A2B" />
-                  <path d="M12 2L22 22H15.5L12 14.5Z" fill="#F7F5F0" />
-                </svg>
-                <span className="font-display text-xs font-bold tracking-[0.14em] text-[#E05A2B] uppercase">
-                  Ready for What Changes Next?
-                </span>
+                  Need a Website, App, AI, Marketing, or Automation?
+                </h2>
+
+                <p className="mt-4 max-w-2xl text-sm leading-relaxed text-[#C6C9D2] sm:text-base">
+                  Tell us what you want to build or improve. We&apos;ll hop on a
+                  free call, map out the simplest path forward, and share a
+                  clear private quote.
+                </p>
               </div>
 
-              <h2
-                id="conversion-heading"
-                className="font-display text-3xl font-extrabold tracking-tight text-[#FFFFFF] sm:text-4xl lg:text-[2.65rem] lg:leading-[1.1]"
-              >
-                Your Business Has Problems. We Build Intelligent Solutions.
-              </h2>
-
-              <p className="mt-4 max-w-2xl text-sm leading-relaxed text-[#C6C9D2] sm:text-base">
-                Let&apos;s identify the exact workflows where AI and custom
-                engineering can make your business faster, leaner, and ready to
-                scale—without hype or guesswork.
-              </p>
-            </div>
-
-            <div className="flex lg:col-span-4 lg:justify-end">
-              <button
-                type="button"
-                onClick={handleFocusForm}
-                className="inline-flex cursor-pointer items-center gap-2 whitespace-nowrap rounded-lg bg-[#E05A2B] px-7 py-4 font-display text-sm font-bold text-[#FFFFFF] transition-colors duration-150 hover:bg-[#C44A20]"
-              >
-                <span>Start Your Project</span>
-                <ArrowDown className="h-4 w-4 shrink-0" aria-hidden="true" />
-              </button>
+              <div className="flex lg:col-span-4 lg:justify-end">
+                <button
+                  type="button"
+                  onClick={handleFocusForm}
+                  className="inline-flex cursor-pointer items-center gap-2 whitespace-nowrap rounded-lg bg-[#E05A2B] px-7 py-4 font-display text-sm font-bold text-[#FFFFFF] shadow-[0_14px_32px_-10px_rgba(224,90,43,0.65)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#C44A20]"
+                >
+                  <span>Start Your Project</span>
+                  <ArrowDown className="h-4 w-4 shrink-0" aria-hidden="true" />
+                </button>
+              </div>
             </div>
           </div>
         </div>
@@ -190,51 +205,50 @@ export function ConversionAndInquiry({
       {/* Section L: Lead Generation Project Inquiry Form */}
       <div
         id="project-inquiry-form"
-        className="border-t border-[#E2DFD7] bg-[#F7F5F0] py-20 lg:py-24"
+        className="bg-gradient-to-b from-[#F7F5F0] via-[#F5F2EA] to-[#EAE5DC] py-20 lg:py-24"
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-10">
             {/* Left Consultation Context Column */}
             <div className="lg:col-span-4">
               <p className="font-display text-xs font-bold tracking-[0.14em] text-[#E05A2B] uppercase">
-                Project Inquiry
+                Free Consultation
               </p>
               <h3 className="mt-3 font-display text-2xl font-extrabold tracking-tight text-[#111318] sm:text-3xl">
-                Tell Us About Your Business Challenge
+                Tell Us What You Want to Build
               </h3>
               <p className="mt-4 text-sm leading-relaxed text-[#4A4E5A]">
-                Share your operational context, current software stack, or
-                product goals. A senior engineer—not a generic sales script—will
-                review your brief.
+                Pick the service you need and share a short note about your
+                business. You&apos;ll hear directly from our team—not a generic
+                sales script.
               </p>
 
               <div className="mt-8 space-y-5 border-t border-[#E2DFD7] pt-6">
                 <div>
                   <p className="font-display text-xs font-extrabold tracking-[0.06em] text-[#111318] uppercase">
-                    01 · Discovery Review
+                    01 · Free 20-Minute Call
                   </p>
                   <p className="mt-1 text-xs leading-relaxed text-[#4A4E5A]">
-                    We assess operational feasibility, integration requirements,
-                    and where automation provides genuine leverage.
+                    We listen to your goals and suggest the simplest, highest-ROI
+                    starting point.
                   </p>
                 </div>
                 <div>
                   <p className="font-display text-xs font-extrabold tracking-[0.06em] text-[#111318] uppercase">
-                    02 · Architecture &amp; Scope Proposal
+                    02 · Clear Plan &amp; Private Quote
                   </p>
                   <p className="mt-1 text-xs leading-relaxed text-[#4A4E5A]">
-                    Receive a clear breakdown of milestones, technical approach,
-                    and commercial estimate tailored to your budget.
+                    Get an honest timeline and custom quote with zero obligation
+                    or hidden extras.
                   </p>
                 </div>
                 <div>
                   <p className="font-display text-xs font-extrabold tracking-[0.06em] text-[#111318] uppercase">
-                    03 · Global Time-Zone Alignment
+                    03 · India &amp; Global Friendly
                   </p>
                   <p className="mt-1 text-xs leading-relaxed text-[#4A4E5A]">
-                    Collaborating with founders and teams across India (IST),
-                    United Kingdom (GMT/BST), United States (ET/PT), and global
-                    regions.
+                    Flexible calls across India (IST), UK (GMT/BST), US (ET/PT),
+                    and international time zones.
                   </p>
                 </div>
               </div>
@@ -242,7 +256,7 @@ export function ConversionAndInquiry({
 
             {/* Right Interactive Inquiry Card */}
             <div className="lg:col-span-8">
-              <div className="rounded-2xl border border-[#E2DFD7] bg-[#FFFFFF] p-6 sm:p-8 lg:p-10">
+              <div className="rounded-2xl border border-[#E2DFD7] bg-[#FFFFFF] p-6 shadow-[0_24px_60px_-28px_rgba(17,19,24,0.16)] sm:p-8 lg:p-10">
                 {submissionResult ? (
                   <div
                     role="status"
